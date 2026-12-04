@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карточка товара</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main>
+        <h1>Каталог товаров</h1>
+
+        <div aria-live="polite" class="visually-hidden" id="live-region"></div>
+
+        <article class="card" aria-labelledby="product-title" aria-describedby="product-desc">
+            <div class="card__image-wrapper">
+                <img src="images/product.png" alt="" aria-hidden="true" class="card__image">
+                <span class="card__badge" aria-hidden="true">Хит</span>
+            </div>
+
+            <div class="card__content">
+                <h2 class="card__title" id="product-title">Беспроводные наушники</h2>
+                <p class="card__description" id="product-desc">
+                    Отличный звук, шумоподавление и до 30 часов работы без подзарядки.
+                </p>
+
+                <h3 class="card__subtitle" id="features-title">Преимущества</h3>
+                <ul class="features" aria-labelledby="features-title">
+                    <li class="features__item">Активное шумоподавление</li>
+                    <li class="features__item">До 30 часов работы</li>
+                    <li class="features__item">Bluetooth 5.3</li>
+                    <li class="features__item features__item--accent">Быстрая зарядка</li>
+                </ul>
+
+                <h3 class="card__subtitle" id="steps-title">Как подключить</h3>
+
+                <ol class="steps" aria-labelledby="steps-title">
+                    <li class="steps__item">Достаньте наушники из кейса</li>
+                    <li class="steps__item">Включите Bluetooth на телефоне</li>
+                    <li class="steps__item">Выберите устройство в списке</li>
+                </ol>
+
+                <p class="card__price" aria-label="Цена товара: 7990 рублей">
+                    <span class="card__price-value">7 990 ₽</span>
+                </p>
+
+                <button class="card__button button button--primary"
+                        type="button"
+                        aria-label="Добавить Беспроводные наушники в корзину"
+                        onclick="addToCart()">
+                    <span class="button__icon" aria-hidden="true">🛒</span>
+                    <span class="button__text">В корзину</span>
+                </button>
+
+                <a href="#" class="card__link link" aria-label="Подробнее о Беспроводных наушниках">
+                    Подробнее
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
