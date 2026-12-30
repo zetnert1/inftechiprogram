@@ -1,0 +1,131 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Статус-борд проекта</title>
+
+    <!-- Внешний способ: основные стили страницы -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Внутренний способ: стиль, который нужен только на этой странице. text-decoration: none здесь перекрывается встроенным стилем ниже -->
+    <style>
+        .board-note {
+            font-size: 14px;
+            font-style: italic;
+            text-align: center;
+            text-decoration: none;
+            color: rgb(127, 140, 141);
+        }
+    </style>
+</head>
+<body>
+    <header class="page-header">
+        <h1 class="page-header__title" id="main-title">Статус-борд проекта</h1>
+        <p class="page-header__meta">Проект «Карточка студента» · Спринт 4 · Версия 0.9</p>
+
+        <nav class="main-nav">
+            <a class="main-nav__link" href="#summary">Сводка</a>
+            <a class="main-nav__link" href="#search">Поиск</a>
+            <a class="main-nav__link" href="#board">Доска задач</a>
+        </nav>
+    </header>
+
+    <main class="page-main">
+        <section class="summary" id="summary">
+            <h2 class="section-title">Сводка по спринту</h2>
+
+            <p class="summary__text">
+                В этом спринте команда заканчивает работу над сайтом «Карточка студента»: добавляет интерактивные элементы на JavaScript, готовит сайт к публикации на GitHub Pages и оформляет документацию. На доске ниже показано, какие задачи ещё ждут своей очереди, какие находятся в работе, а какие уже выполнены.
+            </p>
+
+            <ul class="summary__list">
+                <li class="summary__item">Всего задач: <span class="summary__value">6</span></li>
+                <li class="summary__item">В бэклоге: <span class="summary__value">2</span></li>
+                <li class="summary__item">В работе: <span class="summary__value">2</span></li>
+                <li class="summary__item">Готово: <span class="summary__value">2</span></li>
+            </ul>
+        </section>
+
+        <section class="search" id="search">
+            <h2 class="section-title">Поиск задачи</h2>
+
+            <form class="search__form" action="#">
+                <label class="search__label" for="search-input">Название задачи:</label>
+                <input class="search__input" type="text" id="search-input" name="query" placeholder="Например, README">
+                <button class="search__button" type="submit">Найти</button>
+            </form>
+        </section>
+
+        <section class="board" id="board">
+            <h2 class="section-title">Доска задач</h2>
+
+            <div class="board__columns">
+                <article class="column" id="column-backlog">
+                    <h3 class="column__title">Бэклог</h3>
+
+                    <ul class="column__list">
+                        <li class="task-card">
+                            <h4 class="task-card__title">Добавить sitemap.xml</h4>
+                            <p class="task-card__text">Создать карту сайта со ссылками на все пять страниц.</p>
+                            <p class="task-card__meta">Исполнитель: Згонников И. · до 15.01.2027</p>
+                            <span class="task-card__tag task-card__tag--low">Низкий</span>
+                        </li>
+                        <li class="task-card">
+                            <h4 class="task-card__title">Подготовить презентацию</h4>
+                            <p class="task-card__text">Собрать скриншоты страниц и ссылки для защиты проекта.</p>
+                            <p class="task-card__meta">Исполнитель: Згонников И. · до 20.01.2027</p>
+                            <span class="task-card__tag task-card__tag--medium">Средний</span>
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="column" id="column-progress">
+                    <h3 class="column__title">В работе</h3>
+
+                    <ul class="column__list">
+                        <li class="task-card task-card--urgent">
+                            <h4 class="task-card__title">Опубликовать сайт на GitHub Pages</h4>
+                            <p class="task-card__text">Настроить автоматическое развёртывание через GitHub Actions.</p>
+                            <p class="task-card__meta">Исполнитель: Згонников И. · до 31.12.2026</p>
+                            <span class="task-card__tag task-card__tag--high">Высокий</span>
+                        </li>
+                        <li class="task-card">
+                            <h4 class="task-card__title">Написать README.md</h4>
+                            <p class="task-card__text">Описать проект, способ запуска и добавить ссылку на сайт.</p>
+                            <p class="task-card__meta">Исполнитель: Згонников И. · до 05.01.2027</p>
+                            <span class="task-card__tag task-card__tag--medium">Средний</span>
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="column" id="column-done">
+                    <h3 class="column__title">Готово</h3>
+
+                    <ul class="column__list">
+                        <li class="task-card task-card--done">
+                            <h4 class="task-card__title">Сверстать пять страниц сайта</h4>
+                            <p class="task-card__text">Главная, «Обо мне», «Друзья», «Увлечения» и «Группа».</p>
+                            <p class="task-card__meta">Исполнитель: Згонников И. · 15.12.2026</p>
+                            <span class="task-card__tag task-card__tag--high">Высокий</span>
+                        </li>
+                        <li class="task-card task-card--done">
+                            <h4 class="task-card__title">Добавить скрипты на JavaScript</h4>
+                            <p class="task-card__text">Галерея, слайдер, часы, тема, To-Do и поиск по таблице.</p>
+                            <p class="task-card__meta">Исполнитель: Згонников И. · 29.12.2026</p>
+                            <span class="task-card__tag task-card__tag--medium">Средний</span>
+                        </li>
+                    </ul>
+                </article>
+            </div>
+
+            <!-- Встроенный способ: атрибут style для одного элемента -->
+            <p class="board-note" style="text-decoration: underline;">Доска обновлена 30.12.2026</p>
+        </section>
+    </main>
+
+    <footer class="page-footer">
+        <p class="page-footer__text">&copy; 2026 Згонников Иван Андреевич, ПИЖ-б-о-26-1</p>
+    </footer>
+</body>
+</html>
